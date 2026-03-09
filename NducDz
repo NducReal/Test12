@@ -1,0 +1,162 @@
+
+
+local _7 = tostring(game:GetService('Players').LocalPlayer.UserId) .. '_Nduc'
+local _callgethui8 = gethui()
+
+_callgethui8:FindFirstChild('BananaKeySystem')
+_callgethui8.BananaKeySystem:Destroy()
+
+local _call15 = Instance.new('ScreenGui')
+
+_call15.Name = 'BananaKeySystem'
+_call15.Parent = _callgethui8
+_call15.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+local _call19 = Instance.new('Frame')
+
+_call19.Parent = _call15
+_call19.AnchorPoint = Vector2.new(0.5, 0.5)
+_call19.BackgroundColor3 = Color3.fromRGB(15, 15, 15)
+_call19.Position = UDim2.new(0.5, 0, 0.5, 0)
+_call19.Size = UDim2.new(0, 380, 0, 240)
+_call19.ClipsDescendants = true
+
+local _call29 = Instance.new('UICorner')
+
+_call29.CornerRadius = UDim.new(0, 12)
+_call29.Parent = _call19
+
+local _call33 = Instance.new('UIStroke')
+
+_call33.Color = Color3.fromRGB(255, 225, 53)
+_call33.Thickness = 2
+_call33.Parent = _call19
+
+local _call37 = Instance.new('TextLabel')
+
+_call37.Parent = _call19
+_call37.BackgroundTransparency = 1
+_call37.Position = UDim2.new(0, 0, 0, 20)
+_call37.Size = UDim2.new(1, 0, 0, 30)
+_call37.Font = Enum.Font.GothamBlack
+_call37.Text = '\u{1f34c} Nduc HUB'
+_call37.TextColor3 = Color3.fromRGB(255, 225, 53)
+_call37.TextSize = 24
+
+local _call47 = Instance.new('TextLabel')
+
+_call47.Parent = _call19
+_call47.BackgroundTransparency = 1
+_call47.Position = UDim2.new(0, 0, 0, 50)
+_call47.Size = UDim2.new(1, 0, 0, 20)
+_call47.Font = Enum.Font.GothamSemibold
+_call47.Text = 'Premium Access Required'
+_call47.TextColor3 = Color3.fromRGB(150, 150, 150)
+_call47.TextSize = 13
+
+local _call57 = Instance.new('Frame')
+
+_call57.Parent = _call19
+_call57.BackgroundColor3 = Color3.fromRGB(25, 25, 25)
+_call57.Position = UDim2.new(0.05, 0, 0, 90)
+_call57.Size = UDim2.new(0.9, 0, 0, 45)
+
+local _call65 = Instance.new('UICorner')
+
+_call65.CornerRadius = UDim.new(0, 8)
+_call65.Parent = _call57
+
+local _call69 = Instance.new('TextBox')
+
+_call69.Parent = _call57
+_call69.BackgroundTransparency = 1
+_call69.Position = UDim2.new(0.05, 0, 0, 0)
+_call69.Size = UDim2.new(0.9, 0, 1, 0)
+_call69.Font = Enum.Font.Code
+_call69.PlaceholderText = 'Nh\u{1ead}p Key BANANA-6H-... v\u{e0}o \u{111}\u{e2}y'
+_call69.PlaceholderColor3 = Color3.fromRGB(100, 100, 100)
+_call69.Text = ''
+_call69.TextColor3 = Color3.fromRGB(255, 255, 255)
+_call69.TextSize = 14
+_call69.ClearTextOnFocus = false
+
+local _call81 = Instance.new('TextButton')
+
+_call81.Parent = _call19
+_call81.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+_call81.Position = UDim2.new(0.05, 0, 0, 150)
+_call81.Size = UDim2.new(0.42, 0, 0, 40)
+_call81.Font = Enum.Font.GothamBold
+_call81.Text = 'GET KEY'
+_call81.TextColor3 = Color3.fromRGB(255, 225, 53)
+_call81.TextSize = 14
+
+local _call93 = Instance.new('UICorner')
+
+_call93.CornerRadius = UDim.new(0, 8)
+_call93.Parent = _call81
+
+local _call97 = Instance.new('UIStroke')
+
+_call97.Color = Color3.fromRGB(255, 225, 53)
+_call97.Thickness = 1
+_call97.Parent = _call81
+
+local _call101 = Instance.new('TextButton')
+
+_call101.Parent = _call19
+_call101.BackgroundColor3 = Color3.fromRGB(255, 225, 53)
+_call101.Position = UDim2.new(0.53, 0, 0, 150)
+_call101.Size = UDim2.new(0.42, 0, 0, 40)
+_call101.Font = Enum.Font.GothamBold
+_call101.Text = 'VERIFY'
+_call101.TextColor3 = Color3.fromRGB(0, 0, 0)
+_call101.TextSize = 14
+
+local _call113 = Instance.new('UICorner')
+
+_call113.CornerRadius = UDim.new(0, 8)
+_call113.Parent = _call101
+
+local _call117 = Instance.new('TextLabel')
+
+_call117.Parent = _call19
+_call117.BackgroundTransparency = 1
+_call117.Position = UDim2.new(0, 0, 0, 205)
+_call117.Size = UDim2.new(1, 0, 0, 20)
+_call117.Font = Enum.Font.GothamSemibold
+_call117.Text = 'Account ID: ' .. _7
+_call117.TextColor3 = Color3.fromRGB(100, 100, 100)
+_call117.TextSize = 12
+
+_call81.MouseButton1Click:Connect(function(...)
+    setclipboard('https://keysystem-bananacat.bananacathubb.workers.dev/?hwid=' .. _7)
+
+    _call117.Text = '\u{2705} \u{110}\u{e3} Copy Link! H\u{e3}y ra tr\u{ec}nh duy\u{1ec7}t d\u{e1}n.'
+    _call117.TextColor3 = Color3.fromRGB(0, 255, 136)
+end)
+_call101.MouseButton1Click:Connect(function(...)
+    local _call144 = tostring(_call69.Text):gsub('%s+', ''):upper()
+    local _call146 = _7:gsub('%s+', '')
+
+    _call101.Text = '\u{110}ANG CHECK...'
+    _call117.Text = '\u{110}ang k\u{1ebf}t n\u{1ed1}i Server...'
+    _call117.TextColor3 = Color3.fromRGB(150, 150, 150)
+
+    task.spawn(function(...)
+        game:HttpGet('https://keysystem-bananacat.bananacathubb.workers.dev/api/verify?hwid=' .. _call146:upper() .. '&key=' .. _call144 .. '&t=' .. '2998034.098482349'):match('"status":"success"')
+        writefile('BananaHub_SavedKey.txt', _call144)
+
+        _call117.Text = '\u{2705} X\u{e1}c th\u{1ef1}c th\u{e0}nh c\u{f4}ng! \u{110}ang t\u{1ea3}i Menu...'
+        _call117.TextColor3 = Color3.fromRGB(0, 255, 136)
+        _call101.Text = 'TH\u{c0}NH C\u{d4}NG'
+        _call101.BackgroundColor3 = Color3.fromRGB(0, 255, 136)
+
+        task.wait(1)
+        _call15:Destroy()
+        print('Nduc HUB VERIFIED SUCCESSFULLY!')
+        task.spawn(function(...)
+            loadstring(game:HttpGet('https://raw.githubusercontent.com/aloaloalo322/sssdas/refs/heads/main/cc'))()
+        end)
+    end)
+end)
